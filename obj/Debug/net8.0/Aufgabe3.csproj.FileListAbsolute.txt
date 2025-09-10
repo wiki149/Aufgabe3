@@ -1,0 +1,14 @@
+C:\Users\vvg18\OneDrive\Documents\Aufgabe3\obj\Debug\net8.0\Aufgabe3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vvg18\OneDrive\Documents\Aufgabe3\obj\Debug\net8.0\Aufgabe3.AssemblyInfoInputs.cache
+C:\Users\vvg18\OneDrive\Documents\Aufgabe3\obj\Debug\net8.0\Aufgabe3.AssemblyInfo.cs
+C:\Users\vvg18\OneDrive\Documents\Aufgabe3\obj\Debug\net8.0\Aufgabe3.csproj.CoreCompileInputs.cache
+C:\Users\vvg18\OneDrive\Documents\Aufgabe3\bin\Debug\net8.0\Aufgabe3.exe
+C:\Users\vvg18\OneDrive\Documents\Aufgabe3\bin\Debug\net8.0\Aufgabe3.deps.json
+C:\Users\vvg18\OneDrive\Documents\Aufgabe3\bin\Debug\net8.0\Aufgabe3.runtimeconfig.json
+C:\Users\vvg18\OneDrive\Documents\Aufgabe3\bin\Debug\net8.0\Aufgabe3.dll
+C:\Users\vvg18\OneDrive\Documents\Aufgabe3\bin\Debug\net8.0\Aufgabe3.pdb
+C:\Users\vvg18\OneDrive\Documents\Aufgabe3\obj\Debug\net8.0\Aufgabe3.dll
+C:\Users\vvg18\OneDrive\Documents\Aufgabe3\obj\Debug\net8.0\refint\Aufgabe3.dll
+C:\Users\vvg18\OneDrive\Documents\Aufgabe3\obj\Debug\net8.0\Aufgabe3.pdb
+C:\Users\vvg18\OneDrive\Documents\Aufgabe3\obj\Debug\net8.0\Aufgabe3.genruntimeconfig.cache
+C:\Users\vvg18\OneDrive\Documents\Aufgabe3\obj\Debug\net8.0\ref\Aufgabe3.dll
